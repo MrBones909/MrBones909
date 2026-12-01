@@ -26,4 +26,9 @@ I'm an Indie Game and Software developer eager to expand my knowledge of game de
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/-Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
+## 🎄 Advent of Code 2026 🎄
+
+I am participating in this year's [Advent of Code](https://adventofcode.com/) in a private leaderboard focused on maintaining our skills without LLM assistance.
+This year I will work in C++ so I can continue learning how it differs from C, you can find my repo [here](https://github.com/MrBones909/Advent-of-Code-2026).
+
 </div>
