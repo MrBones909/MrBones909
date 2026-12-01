@@ -12,6 +12,7 @@ I'm an Indie Game and Software developer eager to expand my knowledge of game de
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white&style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c&logoColor=white&style=for-the-badge)
 
 **Frameworks:**  
 ![MonoGame](https://img.shields.io/badge/-MonoGame-E73C00?style=for-the-badge&logo=monogame&logoColor=white)
