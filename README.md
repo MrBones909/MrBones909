@@ -13,11 +13,7 @@ I'm an Indie Game and Software developer eager to expand my knowledge of game de
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white&style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white&style=for-the-badge)
-
-**Frameworks:**  
-![MonoGame](https://img.shields.io/badge/-MonoGame-E73C00?style=for-the-badge&logo=monogame&logoColor=white)
-![MAUI Blazor](https://img.shields.io/badge/-MAUI%20Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![DotNet](https://img.shields.io/badge/-.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white&style=for-the-badge)
 
 **Tools:**  
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
